@@ -1,0 +1,14 @@
+Lemon. You lose bookings in the evening, when nobody answers the phone. So the first thing I would build is the booking itself: day, time, address, done. Large text, one question on each screen, so that older customers can use it alone.
+
+Yes, I built a booking app for a barber shop. Two people cannot take the same time there, and the owner gets a message for each new visit. You need the same.
+
+My plan has three parts, and you pay each one after you have tested it:
+1. Booking, and a list of the visits of the day for your team
+2. Payment by card, and reminders
+3. Google Play
+
+Price: USD 1,155 to 1,705. For your $1,500 I would begin with part 1 and 3 and one kind of payment, and add the rest later. It is ready in 5 to 7 weeks.
+
+Changes after the start: each part includes two rounds. For a new wish you get the price and the new date first, and you decide.
+
+One question: when a customer wants to move a visit, may they do it alone in the app, or do they have to call you?

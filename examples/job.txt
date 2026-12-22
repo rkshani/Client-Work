@@ -1,0 +1,11 @@
+Android app for our cleaning company
+
+We are a small cleaning company in Leeds. At the moment customers book by phone, and we lose bookings in the evening because nobody answers. We need a simple Android app where customers book a visit, choose day and time, and pay by card. Our team should see the bookings of the day in an admin panel. We also want to send reminders.
+
+The design does not have to be special, but it must be easy for older people.
+
+Budget is around $1,500. We would like to start in January and go live before the end of March.
+
+Please start your proposal with the word "Lemon" so that I know you have read this.
+
+Have you built a booking app before? How do you handle changes after we start?

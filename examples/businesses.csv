@@ -1,0 +1,13 @@
+name,website,email,country,city,category,legal_form,seen,source,date,service,fit,able,question,note
+Bright Homes Cleaning Ltd,https://www.brighthomes.example/,info@brighthomes.example,GB,Leeds,Cleaning,,"The site says: ""Book by phone only, 9 to 17""",https://www.brighthomes.example/contact,2026-12-15,Booking app,2,2,Do customers call in the evening too?,
+Bright Homes Cleaning,brighthomes.example,,United Kingdom,York,cleaning,,,,,,,,,
+"Bright Homes Cleaning - Hull",http://brighthomes.example/hull,,UK,Hull,Cleaning,,,,,,,,,
+Anna's Salon,https://annas-salon.example,anna.salon@gmail.com,UK,Leeds,Salon,sole trader,"The newest reviews of the app say that it closes at the start (Android 15)",https://play.google.com/store/apps/details?id=example.annas,2026-12-20,App rescue,2,2,Is the old developer still there?,has a big budget
+Quick Fix Repair LLC,quickfix.example,hello@quickfix.example,USA,Austin,Repair,LLC,"The app was last updated in 2021, and newer phones cannot install it",https://play.google.com/store/apps/details?id=example.quickfix,2026-08-01,App rescue,2,1,,
+Old Town Barber,oldtown.example,,US,Boston,Barber,,,,,,2,2,,
+BigClean Franchise,www.bigclean.example,office@bigclean.example,US,Dallas,Cleaning,,No booking online,https://www.bigclean.example,2026-12-01,Booking app,2,2,,
+Praxis Sonnenschein,sonnenschein.example,praxis@sonnenschein.example,DE,Berlin,Clinic,,No booking online,https://sonnenschein.example,2026-12-10,Booking app,1,2,,
+North Clinic,northcare.example,desk@northcare.example,US,Reno,Clinic,,Forms must be printed and brought along,https://northcare.example/forms,2026-12-18,Booking app,1,1,Who types the forms into the computer?,
+South Repair Shop,northcare.example,,US,Reno,Repair,,No opening hours on the site,https://northcare.example/repair,2026-12-18,Booking app,1,2,,
+,,,,,,,,,,,,,,
+,,nobody@nowhere.example,US,,,,,,,,,,,

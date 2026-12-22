@@ -1,0 +1,37 @@
+{
+ "title": "Booking app for a cleaning company",
+ "client": "Lee",
+ "platform": "upwork",
+ "currency": "USD",
+ "rate": 25,
+ "hours_per_week": 25,
+ "price": "range",
+ "start": "2027-01-11",
+ "deadline": "2027-03-31",
+ "budget": 1500,
+ "problem": "Customers book by phone, and in the evening nobody answers. With the app they can book a visit at any time, and your team sees all visits of the day.",
+ "work": [
+  {"name": "Design of five simple screens with large text", "group": "design", "hours": [5, 7], "milestone": 1},
+  {"name": "Booking: day, time, address, and no double bookings", "hours": [10, 14], "milestone": 1},
+  {"name": "Admin panel: list of visits for each day", "hours": [6, 9], "milestone": 1},
+  {"name": "Payment by card with Stripe, with refunds", "hours": [8, 14], "milestone": 2},
+  {"name": "Reminder on the day before the visit", "hours": [3, 4], "milestone": 2},
+  {"name": "Testing on three real phones", "group": "test", "hours": [6, 8], "milestone": 2},
+  {"name": "Publishing on Google Play and handover", "group": "handover", "hours": [4, 6], "milestone": 3},
+  {"name": "Customers can move a visit without calling", "hours": [5, 7], "optional": true}
+ ],
+ "safety": 10,
+ "milestones": [
+  {"name": "Booking", "done_when": "A new customer books a visit on a test phone, and the team sees it in the admin panel."},
+  {"name": "Payment and reminders", "done_when": "A real card pays, a refund works, and a reminder arrives on the day before."},
+  {"name": "Live on Google Play", "wait_days": 14, "done_when": "The app can be found and installed from Google Play."}
+ ],
+ "extras": [{"name": "Google Play account", "cost": 25, "paid_by": "client"}],
+ "not_included": ["An app for iPhone", "Texts, logo and photos", "The fees of Stripe and of the server"],
+ "client_gives": ["The list of services and prices before the start", "An approved Stripe account before part 2", "One person who tests and answers within two days"],
+ "revisions": 2,
+ "support_days": 30,
+ "check_days": 5,
+ "code_after_payment": true,
+ "valid_days": 14
+}

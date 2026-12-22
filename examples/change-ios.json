@@ -1,0 +1,10 @@
+{
+ "title": "The same app for iPhone",
+ "asked": "2027-02-01",
+ "work": [
+  {"name": "iPhone version of all screens", "hours": [18, 24]},
+  {"name": "Testing on two iPhones", "group": "test", "hours": [5, 7]},
+  {"name": "Publishing in the App Store", "group": "handover", "hours": [4, 6]}
+ ],
+ "extras": [{"name": "Apple developer account for one year", "cost": 99, "paid_by": "client"}]
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.client-work/
+examples/*.html
+examples/quote.md
+examples/*-short.csv
+*.zip
+*.skill
+.DS_Store

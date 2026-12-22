@@ -1,0 +1,38 @@
+{
+  "checked": "2026-12-23",
+  "note": "Rules of platforms and of countries, with the page they come from. `limit_sure: false` means that the number was not found on an official page. This is no legal advice.",
+  "platforms": {
+    "upwork": {
+      "name": "Upwork", "limit": 5000, "limit_sure": false, "fee": [0, 15],
+      "contact": "before", "contact_text": "No contact details and no talk outside Upwork before the contract has started. It can cost the account.",
+      "pay": "All payments of a client from Upwork go through Upwork for 24 months, unless a conversion fee is paid.",
+      "pages": ["https://support.upwork.com/hc/en-us/articles/360052511133-Circumvention-and-why-it-s-against-the-rules", "https://www.upwork.com/legal", "https://www.upwork.com/pricing/freelancer"]
+    },
+    "fiverr": {
+      "name": "Fiverr", "limit": null, "fee": [20, 20],
+      "contact": "always", "contact_text": "No contact details, no other chat apps and no payment outside Fiverr, also after the order.",
+      "pay": "All payments go through Fiverr.",
+      "pages": ["https://help.fiverr.com/hc/en-us/articles/37333125829649-Our-Community-Standards", "https://community.fiverr.com/public/blogs/taking-business-off-platform-2025-06-02", "https://help.fiverr.com/hc/en-us/articles/5244747923985-Seller-coupons"]
+    },
+    "airtasker": {
+      "name": "Airtasker", "limit": 1500, "limit_sure": true, "fee": null, "total_only": true,
+      "contact": "before", "contact_text": "No contact details and no links to other pages before the task is assigned to you.",
+      "pay": "The offer must be the full price. No hourly offer, no \"price later\", no payment outside.",
+      "pages": ["https://support.airtasker.com/hc/en-us/articles/360020896011-Everything-Taskers-should-know-about-making-an-offer", "https://support.airtasker.com/hc/en-us/articles/224861347-Payment-Community-Guidelines-for-Taskers"]
+    },
+    "linkedin": {
+      "name": "LinkedIn invitation", "limit": 200, "limit_sure": true, "fee": [0, 0],
+      "contact": "ok", "note": "200 letters and five personal invitations a month with a free account, 300 letters with Premium.",
+      "pages": ["https://www.linkedin.com/help/linkedin/answer/a563153", "https://www.linkedin.com/help/linkedin/answer/a6239760"]
+    },
+    "direct": {"name": "Direct client", "limit": null, "fee": [0, 0], "contact": "ok", "pages": []}
+  },
+  "email": {
+    "US": {"name": "United States", "cold": "yes", "text": "Allowed. Honest sender and subject, a real postal address, a clear way to say stop. Stop within 10 business days.", "page": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"},
+    "GB": {"name": "United Kingdom", "cold": "companies", "text": "Allowed to companies (Ltd, LLP, PLC). Not to sole traders and simple partnerships without their yes.", "page": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/"},
+    "CA": {"name": "Canada", "cold": "published", "text": "Only when the business itself has published the address, without \"no advertising\", and your message fits the job of that person. Save the page and the date as proof.", "page": "https://crtc.gc.ca/eng/com500/guide.htm"},
+    "AU": {"name": "Australia", "cold": "no", "text": "You need their yes first. An address on a website alone is not a yes.", "page": "https://www.acma.gov.au/spam-compliance-alerts"},
+    "DE": {"name": "Germany", "cold": "no", "text": "You need their yes first, also from businesses.", "page": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"},
+    "AT": {"name": "Austria", "cold": "no", "text": "You need their yes first, also from businesses. The same for calls.", "page": "https://bmf.gv.at/en/topics/Telecom-and-Postal-Services/Telecommunications-Law-and-Policy/Unsolicited-messages.html"}
+  }
+}

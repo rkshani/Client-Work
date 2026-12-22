@@ -1,0 +1,15 @@
+{
+ "name": "Sam",
+ "services": ["Android apps", "app rescue", "publishing on Google Play"],
+ "currency": "USD",
+ "rate": 25,
+ "hours_per_week": 25,
+ "platforms": ["upwork", "direct"],
+ "proof": [
+  {"claim": "Built a booking app for a barber shop: two people cannot take the same time, the owner gets a message for each new visit", "link": "https://example.com/barber"},
+  {"claim": "6 years of Android work", "link": "https://example.com/about"}
+ ],
+ "niches": ["cleaning", "salon", "barber", "clinic", "repair"],
+ "countries": ["US", "GB"],
+ "avoid": ["bigclean.example", "casino"]
+}
